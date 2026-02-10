@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McDonald's: Burgers, Fries & More. Quality Ingredients.</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Speedee:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap');
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Utility Bar -->
+    <div class="utility-bar bg-white d-none d-lg-block border-bottom py-2">
+        <div class="container d-flex justify-content-between align-items-center">
+            <!-- Left Side: Language -->
+            <div class="dropdown">
+                <a class="text-decoration-none text-dark dropdown-toggle small" href="#" role="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    Language
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">English</a></li>
+                    <li><a class="dropdown-item" href="#">Español</a></li>
+                </ul>
+            </div>
+
+            <!-- Right Side: Links & Search -->
+            <div class="d-flex align-items-center gap-4">
+                <a href="#" class="text-decoration-none text-dark small">Sign Up for Email</a>
+                <a href="#" class="text-decoration-none text-dark small">Careers</a>
+                <div class="d-flex align-items-center gap-2 cursor-pointer search-trigger">
+                    <i class="fa-solid fa-magnifying-glass small"></i>
+                    <span class="small">Search</span>
+                </div>
+                <div class="d-flex align-items-center gap-2 cursor-pointer location-trigger">
+                    <i class="fa-solid fa-location-dot text-danger small"></i>
+                    <a href="#" class="text-decoration-none text-primary small">Find Your Restaurant</a>
+                </div>
+                <a href="#" class="btn btn-warning fw-bold px-4 py-2 small rounded-2">Order Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3" id="mainNavbar">
+        <div class="container">
+            <!-- Brand/Logo -->
+            <a class="navbar-brand me-5" href="#">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/1200px-McDonald%27s_Golden_Arches.svg.png"
+                    alt="McDonald's" height="40">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Our Menu
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Burgers</a></li>
+                            <li><a class="dropdown-item" href="#">Chicken & Fish Sandwiches</a></li>
+                            <li><a class="dropdown-item" href="#">McNuggets® and Meals</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Download App</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">MyMcDonald's Rewards</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">McValue℠ &amp; Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">McDelivery®</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Our Food</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Gift Cards</a>
+                    </li>
+                </ul>
+                <!-- Mobile Only Actions -->
+                <div class="d-lg-none mt-3">
+                    <a href="#" class="btn btn-warning w-100 fw-bold mb-2">Order Now</a>
+                    <div class="d-flex justify-content-between">
+                        <a href="#" class="text-decoration-none text-dark small"><i
+                                class="fa-solid fa-location-dot text-danger me-1"></i> Find Restaurant</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section 1: Hot Honey (Dark Background) -->
+        <section class="container py-5 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0 bg-white"
+                    style="min-height: 50px;">
+                    <img src="image1.avif" alt="Free Fries Promo"
+                        class="img-fluid py-5 bg-white w-100 h-90 object-fit-cover">
+                    <!-- Image Placeholder: Hot Honey Lineup -->
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">Hot Honey Sauce makes a perfect order better</h2>
+                    <p class="mb-4">Meet the new Hot Honey lineup that's bringing can't-get-enough flavor all day long.
+                        Start your morning with the <a href="#" class="text-primary">Hot Honey Sausage Egg Biscuit</a>
+                        only at breakfast. Keep the flavor going with the <a href="#" class="text-primary">Hot Honey
+                            Snack Wrap®</a> and <a href="#" class="text-primary">Bacon Hot Honey McCrispy®</a>. Plus,
+                        you can add a <a href="#" class="text-primary">Hot Honey Sauce Dip Cup</a> to any order if you
+                        want to get extra saucy. Try it today for a limited time.*</p>
+                    <small class="text-muted d-block mb-4" style="font-size: 0.75rem;">*At participating McDonald's for
+                        a limited time.</small>
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Start Your Order</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Free Large Fries (White Background, Red Circle) -->
+        <section class="container py-4 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0 bg-white d-flex align-items-center justify-content-center"
+                    style="min-height: 400px;">
+                    <!-- Image Placeholder: Fries, Red 'Free' Circle, Phone App -->
+                    <img src="https://s7d1.scene7.com/is/image/mcdonalds/COM_1PUB_FreeLargeFries_2026:1-column-desktop?resmode=sharp2" alt="Free Fries Promo"
+                        class="img-fluid py-5 w-100 h-90 object-fit-cover">
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">Free large Fries w/ $1 min. purchase</h2>
+                    <p class="mb-4">Free large Fries to keep you company. Download the app and <strong>get 'em with your
+                            first purchase</strong> of $1+.* Every $1 you spend earns 100 points, redeemable for free
+                        food.</p>
+                    <small class="text-muted d-block mb-4" style="font-size: 0.7rem;">*Offer valid 1x thru the last day
+                        of month for first time app users at participating McDonald's. May take up to 48 hours to appear
+                        in your deals. Must opt in to Rewards. Excludes tax.</small>
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Get Free Large Fries in the
+                            App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: McDelivery (Lifestyle Image) -->
+        <section class="container py-4 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0 position-relative" style="min-height: 400px;">
+                    <img src="https://s7d1.scene7.com/is/image/mcdonalds/1PUB_Storefront_2336x1040:1-column-desktop?resmode=sharp2" alt="McDelivery"
+                        class="w-100 h-90 object-fit-cover py-5 position-absolute">
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">McDelivery® is where you get food. And free food.</h2>
+                    <p class="mb-4">Every McDelivery order in the app lets you earn MyMcDonald's Rewards points—use
+                        those to get your free food. And, yup, you can get 'em delivered, too. Imagine, McD's you didn't
+                        pay for brought right to you. <a href="#" class="text-primary">Check out how easy ordering
+                            delivery is in the app.</a>*</p>
+                    <small class="text-muted d-block mb-4" style="font-size: 0.7rem;">*At participating McDonald's. Must
+                        opt into Rewards. McDelivery prices may be higher than at restaurants. Delivery/other fees may
+                        apply.</small>
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Earn Points with McDelivery</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Section: Black Designers -->
+        <section class="container py-4 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0 position-relative" style="min-height: 400px;">
+                    <img src="https://s7d1.scene7.com/is/image/mcdonalds/SnackWrap_COM_1Pub:1-column-desktop?resmode=sharp2"
+                        alt="Change of Fashion" class="w-100 h-90 py-5 object-fit-cover">
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">‘More Black Designers’ is the New Black</h2>
+                    <p class="mb-4">The 2024 McDonald’s Change of Fashion Program is focused on driving change when it
+                        comes to Black representation in fashion. The industry frequently pulls inspiration from Black
+                        culture, but doesn’t always embrace Black creatives. After all, only 7.3% of American fashion
+                        designers are Black.*</p>
+                    <p class="mb-4">So, we’re pairing five, rising Black designers with five fashion insiders for
+                        career-changing mentorships. The program will also provide access and resources, and give their
+                        brands a chance to shine.</p>
+                    <small class="text-muted d-block mb-4" style="font-size: 0.7rem;">*Per Zippia.com as of
+                        2021.</small>
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Follow on Instagram
+                            @wearegolden</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Faster Faves -->
+        <section class="container py-4 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0 position-relative" style="min-height: 400px;">
+                    <img src="https://s7d1.scene7.com/is/image/mcdonalds/1PUB_ROA_2336x1040:1-column-desktop?resmode=sharp2" alt="Faster Faves"
+                        class="w-100 h-90 py-5 object-fit-cover">
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">New: Faster Faves, Only in the App</h2>
+                    <p class="mb-4">We now prep when you’re on the way if you choose Curbside, Front Counter—or dine in
+                        for Table Service. Just order ahead in the app to save time. Because waiting in line for faves?
+                        Not our thing either.*</p>
+                    <small class="text-muted d-block mb-4" style="font-size: 0.7rem;">*At participating
+                        McDonald’s.</small>
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Order Ahead in the App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Snack Wrap (Red/Teal Split Background) -->
+        <section class="container py-4 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0"
+                    style="min-height: 400px;  display: flex; align-items: center; justify-content: center;">
+                    <!-- Placeholder representing the detailed Snack Wrap image -->
+                    <img src="https://s7d1.scene7.com/is/image/mcdonalds/SnackWrap_COM_1Pub:1-column-desktop?resmode=sharp2"
+                        alt="Snack Wrap" class="img-fluid w-100 h-90 py-5 object-fit-cover">
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">Snack Wrap® is back</h2>
+                    <p class="mb-4">After 9 years of asking, you win. Choose between a <a href="#"
+                            class="text-primary">Ranch Snack Wrap</a> and <a href="#" class="text-primary">Spicy Snack
+                            Wrap</a>, or double up and enjoy one of each. Waiting has a way of working up an appetite.
+                    </p>
+                    <p class="mb-4">PS: It’s all thanks to you, sorry it took so long.</p>
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Order in the App</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: McValue (Light Blue Background) -->
+        <section class="container py-4 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0  d-flex align-items-center justify-content-center"
+                    style="min-height: 400px;">
+                    <img src="https://s7d1.scene7.com/is/image/mcdonalds/1PUB-MCVALUE-INTRO-1:1-column-desktop?resmode=sharp2" alt="McValue"
+                        class="img-fluid w-100 h-90 py-5 p-5">
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">Wanna save $$? Do it with McValue®</h2>
+                    <p class="mb-4">Get more than you expect (and for less) with meal deals, all-day deals,
+                        stuff-you-can't-stop-thinking-about deals & more with <a href="#"
+                            class="text-primary">McValue</a>.</p>
+                    <p class="mb-4">Check out the three ways to save:*</p>
+                    <ol class="mb-4 fw-bold small">
+                        <li>Meal Deals starting at $5</li>
+                        <li>Buy One, Add One for $1 all day long</li>
+                        <li>App Exclusive Deals</li>
+                    </ol>
+                    <small class="text-muted d-block mb-4" style="font-size: 0.7rem;">*Prices and participation may
+                        vary. Meal Deal for a limited time only. Buy one add one for $1 valid for item of equal or
+                        lesser value. Must opt in to Rewards for app deals.</small>
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Order in the App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Breakfast (Red Background) -->
+        <section class="container py-4 fade-in-section">
+            <div class="row g-0 shadow-none overflow-hidden rounded-2">
+                <div class="col-md-7 p-0 d-flex align-items-center justify-content-center"
+                    style="min-height: 400px;">
+                    <img src="https://s7d1.scene7.com/is/image/mcdonalds/1PUB_Breakfast_2336x1040:1-column-desktop?resmode=sharp2" alt="Breakfast"
+                        class="img-fluid w-100 h-90 py-5 object-fit-cover">
+                </div>
+                <div class="col-md-5 bg-white p-5 d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold mb-4">Breakfast comes first. Don’t forget it.</h2>
+                    <p class="mb-4">You don’t wake up dreaming of Fries, but you do dream of a McGriddles®, McMuffin®,
+                        Biscuit or Hash Browns. It’s time to put lunch back in its place—order breakfast when you can in
+                        the app for pickup or McDelivery.*</p>
+                    <small class="text-muted d-block mb-4" style="font-size: 0.7rem;">*At participating McDonald's.
+                        Prices may be higher than at restaurants. Delivery/other fees may apply.</small>
+
+                    <div>
+                        <a href="#" class="btn btn-warning px-4 py-2 rounded-2 fw-bold">Order in the App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white pt-5 pb-3 border-top mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">About Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-secondary text-decoration-none small">About Us</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Our History</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Leadership Team</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Values In Action</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">Services</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-secondary text-decoration-none small">Services</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Wi-Fi</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Gift Cards</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">PlayPlaces & Parties</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">McDelivery®</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">Community</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-secondary text-decoration-none small">Community</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">HACER® Scholarships</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Ronald McDonald House
+                                Charities®</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Asian Pacific American</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-secondary text-decoration-none small">Contact Us</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Gift Card FAQs</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Donations</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Employment</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Social Media & App Stores -->
+            <div class="d-flex justify-content-between align-items-center py-4 border-bottom flex-wrap gap-3">
+                <div class="social-icons d-flex gap-3">
+                    <a href="#" class="text-dark fs-5"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="text-dark fs-5"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="text-dark fs-5"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="text-dark fs-5"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="text-dark fs-5"><i class="fa-brands fa-tumblr"></i></a>
+                    <a href="#" class="text-dark fs-5"><i class="fa-brands fa-spotify"></i></a>
+                </div>
+                <div class="app-stores d-flex gap-3">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Download_on_the_App_Store_Badge.svg/135px-Download_on_the_App_Store_Badge.svg.png"
+                        alt="App Store" height="40">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/135px-Google_Play_Store_badge_EN.svg.png"
+                        alt="Google Play" height="40">
+                </div>
+            </div>
+
+            <!-- Lower Footer -->
+            <div class="row pt-4 align-items-center">
+                <div class="col-md-8 d-flex gap-lg-4 gap-2 flex-wrap mb-3 mb-md-0">
+                    <a href="#" class="text-secondary text-decoration-none small">Privacy (Updated)</a>
+                    <a href="#" class="text-secondary text-decoration-none small">California Privacy Notice</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Terms & Conditions</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Consumer Health Data</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Accessibility</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Do Not Sell or Share My Personal
+                        Information</a>
+                    <a href="#" class="text-secondary text-decoration-none small">Cookie Settings</a>
+                </div>
+                <div class="col-md-4 text-md-end text-center">
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-end gap-2">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/50px-McDonald%27s_Golden_Arches.svg.png"
+                            alt="Logo" height="20">
+                        <span class="text-secondary small">© 2017 - 2026 McDonald's. All Rights Reserved</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

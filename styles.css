@@ -1,0 +1,139 @@
+/* Global Styles */
+:root {
+    --mcd-red: #da291c;
+    --mcd-yellow: #ffc72c;
+    --mcd-black: #292929;
+    --mcd-grey: #f2f2f2;
+    --mcd-blue: #0274b6;
+    /* Classic link blue */
+}
+
+body {
+    font-family: 'Speedee', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--mcd-black);
+    background-color: #fcfcfc;
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+a {
+    transition: color 0.15s ease-in-out;
+}
+
+/* Top Utility Bar */
+.utility-bar {
+    font-size: 0.85rem;
+    background: #fff;
+}
+
+.utility-bar a:hover {
+    text-decoration: underline !important;
+}
+
+/* Navbar */
+.navbar {
+    padding-top: 1.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.nav-link {
+    font-weight: 400;
+    color: var(--mcd-black) !important;
+    font-size: 0.95rem;
+    margin-right: 0.5rem;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.btn-warning {
+    background-color: var(--mcd-yellow);
+    border-color: var(--mcd-yellow);
+    color: var(--mcd-black);
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 12px 24px;
+    border-radius: 4px;
+    /* Not pills, but rounded rectangles */
+    transition: background-color 0.2s;
+}
+
+.btn-warning:hover {
+    background-color: #e5b020;
+    border-color: #e5b020;
+}
+
+/* Promo Sections */
+section.container {
+    max-width: 1180px;
+}
+
+/* Card/Section Styling */
+.row.shadow-sm {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+    border: 1px solid #e0e0e0;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+}
+
+footer h5 {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+footer ul li {
+    margin-bottom: 0.75rem;
+}
+
+/* Animation Classes */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    will-change: opacity, visibility;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* Cursor Helpers */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Text Colors */
+.text-primary {
+    color: var(--mcd-blue) !important;
+    text-decoration: underline;
+}
+
+.text-primary:hover {
+    color: #005689 !important;
+    text-decoration: none;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .btn-warning {
+        width: 100%;
+    }
+
+    .col-md-5.p-5 {
+        padding: 2rem !important;
+    }
+}
